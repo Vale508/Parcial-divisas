@@ -1,0 +1,46 @@
+.app-container {
+  max-width: 900px;
+  margin: 2rem auto;
+  font-family: cursive;
+  padding: 3rem;
+  font-size: 20px;
+  background-color: rgb(173, 216, 216);
+}
+
+h1 {
+  font-size: 1.8rem;
+  margin-bottom: 1.5rem;
+}
+
+h2 {
+  margin-top: 2rem;
+  font-size: 1.4rem;
+}
+
+.form-group {
+  margin-bottom: 1.2rem;
+}
+
+label {
+  margin-right: 1rem;
+  display: inline-block;
+}
+
+input[type="number"],
+input[type="date"],
+select {
+  padding: 0.4rem;
+  font-size: 1rem;
+  margin-right: 1rem;
+  border: 1px solid #0e0d0d;
+  border-radius: 4px;
+}
+
+.resultado {
+  margin-bottom: 1.5rem;
+  font-size: 1.2rem;
+}
+
+.chart-container {
+  height: 400px;
+}
